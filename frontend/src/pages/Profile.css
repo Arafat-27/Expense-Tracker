@@ -1,0 +1,10 @@
+.profile-page {
+  padding: 2.5rem;
+}
+
+.profile-card {
+  max-width: 360px;
+  padding: 1.6rem;
+  border-radius: 20px;
+  background: var(--card);
+}

@@ -1,0 +1,20 @@
+:root {
+  --bg: #020617;
+  --card: rgba(255, 255, 255, 0.06);
+  --text: #ffffff;
+  --muted: #94a3b8;
+}
+
+:root.light {
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --text: #020617;
+  --muted: #475569;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
